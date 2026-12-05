@@ -10,5 +10,5 @@
     gap: 1rem;
     color: var(--texto-suave);
 }
-html.dark .story-card { border-left-color: #00ff41; }
+html.dark .story-card { border-left-color: var(--matrix-green); }
 .story-card p { font-size: 1.1rem; }
