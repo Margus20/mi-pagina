@@ -49,6 +49,9 @@
     /* Tipografías centralizadas */
     --fuente-cuerpo: 'Nunito', 'Segoe UI', system-ui, sans-serif;
     --fuente-titulo: 'Russo One', sans-serif;
+
+    /* Transición base */
+    --transicion-base: 0.3s ease;
 }
 
 /* ===== TEMA OSCURO: estilo Matrix ===== */
