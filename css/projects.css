@@ -15,12 +15,12 @@
 .project-card:hover {
     transform: translateY(-6px);
     border-left-color: var(--celeste);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    box-shadow: 0 8px 24px var(--sombra-negra-suave);
 }
-html.dark .project-card { border-left-color: #00ff41; }
+html.dark .project-card { border-left-color: var(--matrix-green); }
 html.dark .project-card:hover {
-    border-left-color: #66ff88;
-    box-shadow: 0 0 20px rgba(0, 255, 65, 0.3);
+    border-left-color: var(--verde-claro);
+    box-shadow: 0 0 20px var(--sombra-verde-suave);
 }
 .project-icon { font-size: 2.4rem; margin-bottom: 0.8rem; }
 .project-card h3 {
@@ -28,7 +28,7 @@ html.dark .project-card:hover {
     font-size: 1.2rem;
     color: var(--texto);
 }
-html.dark .project-card h3 { text-shadow: 0 0 8px rgba(0, 255, 65, 0.4); }
+html.dark .project-card h3 { text-shadow: 0 0 8px var(--sombra-verde-baja); }
 .project-card p {
     color: var(--texto-suave);
     font-size: 1.1rem;
