@@ -6,7 +6,7 @@
     text-decoration: none;
     font-weight: 700;
     font-size: 1rem;
-    font-family: 'Nunito', sans-serif;
+    font-family: var(--fuente-cuerpo);
     transition: transform 0.2s, box-shadow 0.2s, background 0.2s, color 0.2s;
     min-height: 44px;
     min-width: 44px;
@@ -18,20 +18,20 @@
 .btn-primary:hover {
     transform: translateY(-2px);
     background: var(--btn-hover);
-    box-shadow: 0 6px 18px rgba(12, 183, 242, 0.45);
+    box-shadow: 0 6px 18px var(--sombra-azul);
 }
 html.dark .btn-primary:hover {
-    box-shadow: 0 0 25px rgba(0, 255, 65, 0.7);
+    box-shadow: 0 0 25px var(--sombra-verde-fuerte);
 }
 .btn-outline {
     border: 2px solid var(--outline);
-    color: #000000;
+    color: var(--negro);
     background: var(--outline);
 }
 .btn-outline:hover {
-    background: #d9b504;
+    background: var(--amarillo-oscuro);
     transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(242, 203, 5, 0.5);
+    box-shadow: 0 6px 18px var(--sombra-amarilla);
 }
 html.dark .btn-outline {
     border: 2px solid var(--outline);
@@ -40,6 +40,6 @@ html.dark .btn-outline {
 }
 html.dark .btn-outline:hover {
     background: var(--outline);
-    color: #000000;
-    box-shadow: 0 0 20px rgba(0, 255, 65, 0.5);
+    color: var(--negro);
+    box-shadow: 0 0 20px var(--sombra-verde);
 }
