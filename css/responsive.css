@@ -1,4 +1,4 @@
-/* ===== Responsive Mobile First ===== */
+/* ===== Responsive Mobile First (solo media queries con min-width) ===== */
 
 /* Tablet y pantallas medianas (desde 768px) */
 @media (min-width: 768px) {
@@ -27,6 +27,43 @@
         font-size: clamp(1.8rem, 4.5vw, 2.4rem);
         margin-bottom: 2.5rem;
     }
+
+    /* Hero más espacioso */
+    .hero { padding: 7rem 1.5rem 3rem; }
+    .hero h1 { font-size: clamp(2rem, 5.5vw, 3.4rem); }
+    .typing-text { font-size: clamp(1.1rem, 3.2vw, 1.5rem); }
+    .hero-buttons { gap: 1rem; }
+
+    /* Botones un poco más grandes */
+    .btn { font-size: 1.05rem; }
+
+    /* Estadísticas más espaciadas */
+    .stats { padding: 2rem 1.5rem; gap: 1rem; }
+    .stat-card { padding: 1.5rem 1rem; }
+    .stat-number { font-size: 2.6rem; }
+    .stat-label { font-size: 1rem; }
+
+    /* Proyectos más grandes */
+    .projects-grid { gap: 1.5rem; }
+    .project-card { padding: 1.8rem; }
+    .project-card h3 { font-size: 1.25rem; }
+    .project-card p { font-size: 1.2rem; }
+
+    /* Historia más espaciosa */
+    .story-card { padding: 2rem; }
+    .story-card p { font-size: 1.2rem; }
+
+    /* Apoyo más grande */
+    .support-options { gap: 1.5rem; margin-bottom: 2rem; }
+    .support-card { padding: 2rem; }
+    .support-card h3 { font-size: 1.25rem; }
+    .support-card p { font-size: 1.2rem; }
+    .cta-box { padding: 2rem; gap: 1.2rem; }
+    .cta-box p { font-size: 1.3rem; }
+
+    /* Footer más espacioso */
+    footer { padding: 2rem 1.5rem; }
+    footer p { font-size: 1.05rem; }
 }
 
 /* Escritorio (desde 1024px) */
