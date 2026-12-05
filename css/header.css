@@ -12,8 +12,8 @@
     z-index: 1000;
     transition: background 0.3s ease, box-shadow 0.3s ease;
 }
-#navbar.scrolled { box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25); }
-html.dark #navbar.scrolled { box-shadow: 0 2px 12px rgba(0, 255, 65, 0.3); }
+#navbar.scrolled { box-shadow: 0 2px 12px var(--sombra-negra); }
+html.dark #navbar.scrolled { box-shadow: 0 2px 12px var(--sombra-verde-suave); }
 
 .logo img {
     height: 40px;
@@ -48,8 +48,8 @@ html.dark #navbar.scrolled { box-shadow: 0 2px 12px rgba(0, 255, 65, 0.3); }
     transition: color 0.2s, text-shadow 0.2s;
 }
 .nav-links a:hover { color: var(--amarillo); }
-html.dark .nav-links a { text-shadow: 0 0 5px rgba(0, 255, 65, 0.3); }
-html.dark .nav-links a:hover { color: #66ff88; }
+html.dark .nav-links a { text-shadow: 0 0 5px var(--sombra-verde-suave); }
+html.dark .nav-links a:hover { color: var(--verde-claro); }
 
 /* Hamburguesa visible en móvil */
 .menu-toggle {
@@ -82,9 +82,9 @@ html.dark .nav-links a:hover { color: #66ff88; }
     transition: background 0.2s, transform 0.2s, box-shadow 0.2s, border-color 0.2s;
 }
 .theme-toggle:hover {
-    background: #b83406;
+    background: var(--naranja-oscuro);
     transform: scale(1.08);
-    box-shadow: 0 0 15px rgba(217, 63, 7, 0.5);
+    box-shadow: 0 0 15px var(--sombra-naranja);
 }
 html.dark .theme-toggle {
     background: rgba(0, 255, 65, 0.18);
@@ -92,5 +92,5 @@ html.dark .theme-toggle {
 }
 html.dark .theme-toggle:hover {
     background: rgba(0, 255, 65, 0.32);
-    box-shadow: 0 0 15px rgba(0, 255, 65, 0.5);
+    box-shadow: 0 0 15px var(--sombra-verde);
 }
