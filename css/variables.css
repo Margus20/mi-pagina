@@ -1,0 +1,73 @@
+/* ===== TEMA CLARO (predeterminado) ===== */
+:root {
+    /* Colores de marca constantes */
+    --azul-fuerte: #004AAD;
+    --naranja: #D93F07;
+    --amarillo: #F2CB05;
+    --celeste: #0CB7F2;
+    --celeste-oscuro: #0a9fd6;
+
+    /* Verde Matrix (SOLO para modo oscuro) */
+    --matrix-green: #00ff41;
+    --matrix-green-dark: #00cc33;
+
+    /* Colores naturales de redes sociales */
+    --instagram: #E1306C;
+    --tiktok: #000000;
+    --telegram: #0088cc;
+
+    /* Superficies y textos del tema claro: letras NEGRAS */
+    --fondo: #FFFFFF;
+    --fondo-suave: #f4f6f8;
+    --texto: #111111;
+    --texto-suave: #333333;
+    --borde: #d9e0e8;
+
+    /* Header y footer en tema claro */
+    --header-bg: #D93F07;
+    --header-texto: #FFFFFF;
+    --footer-bg: #004AAD;
+    --footer-texto: #FFFFFF;
+
+    /* Botones en tema claro: AZUL CIELO con texto NEGRO */
+    --btn-bg: #0CB7F2;
+    --btn-texto: #000000;
+    --btn-hover: #0a9fd6;
+    --outline: #F2CB05;
+
+    /* Otros colores de tema claro */
+    --link-hover: #004AAD;
+    --typing-color: #004AAD;
+    --stat-color: #004AAD;
+    --hero-glow: rgba(0, 74, 173, 0.08);
+    --cta-glow: rgba(0, 74, 173, 0.10);
+}
+
+/* ===== TEMA OSCURO: estilo Matrix ===== */
+html.dark {
+    /* Superficies y textos: VERDES */
+    --fondo: #0d1117;
+    --fondo-suave: #161b22;
+    --texto: #00ff41;
+    --texto-suave: #00cc33;
+    --borde: #2d333b;
+
+    /* Header y footer en modo oscuro: NEGRO */
+    --header-bg: #000000;
+    --header-texto: #00ff41;
+    --footer-bg: #000000;
+    --footer-texto: #00ff41;
+
+    /* Botones en modo oscuro: VERDES */
+    --btn-bg: #00ff41;
+    --btn-texto: #000000;
+    --btn-hover: #00cc33;
+    --outline: #00ff41;
+
+    /* Otros colores de tema oscuro */
+    --link-hover: #00ff41;
+    --typing-color: #00ff41;
+    --stat-color: #00ff41;
+    --hero-glow: rgba(0, 255, 65, 0.2);
+    --cta-glow: rgba(0, 255, 65, 0.15);
+}
