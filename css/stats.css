@@ -18,12 +18,12 @@
     flex-direction: column;
     gap: 0.3rem;
 }
-html.dark .stat-card { border-top-color: #00ff41; }
+html.dark .stat-card { border-top-color: var(--matrix-green); }
 .stat-number {
     font-size: 2.2rem;
     color: var(--stat-color);
 }
-html.dark .stat-number { text-shadow: 0 0 15px rgba(0, 255, 65, 0.5); }
+html.dark .stat-number { text-shadow: 0 0 15px var(--sombra-verde); }
 .stat-label {
     color: var(--texto-suave);
     font-size: 0.95rem;
