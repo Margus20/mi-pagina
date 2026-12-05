@@ -21,7 +21,7 @@
     font-size: 1.2rem;
     color: var(--texto);
 }
-html.dark .support-card h3 { text-shadow: 0 0 8px rgba(0, 255, 65, 0.4); }
+html.dark .support-card h3 { text-shadow: 0 0 8px var(--sombra-verde-baja); }
 .support-card p { color: var(--texto-suave); font-size: 1.1rem; }
 .cta-box {
     background: linear-gradient(135deg, var(--hero-glow), var(--cta-glow));
@@ -35,4 +35,4 @@ html.dark .support-card h3 { text-shadow: 0 0 8px rgba(0, 255, 65, 0.4); }
     gap: 1rem;
 }
 .cta-box p { color: var(--texto); font-size: 1.15rem; }
-html.dark .cta-box p { text-shadow: 0 0 10px rgba(0, 255, 65, 0.4); }
+html.dark .cta-box p { text-shadow: 0 0 10px var(--sombra-verde-baja); }
