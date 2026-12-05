@@ -13,16 +13,16 @@
     margin-bottom: 1rem;
     color: var(--texto);
 }
-html.dark .hero h1 { text-shadow: 0 0 20px rgba(0, 255, 65, 0.6); }
+html.dark .hero h1 { text-shadow: 0 0 20px var(--sombra-verde-media); }
 .typing-text {
-    font-family: 'Nunito', sans-serif;
+    font-family: var(--fuente-cuerpo);
     font-size: clamp(1rem, 4vw, 1.5rem);
     color: var(--typing-color);
     min-height: 1.8em;
     margin-bottom: 2rem;
     font-weight: 700;
 }
-html.dark .typing-text { text-shadow: 0 0 15px rgba(0, 255, 65, 0.5); }
+html.dark .typing-text { text-shadow: 0 0 15px var(--sombra-verde); }
 .hero-buttons {
     display: flex;
     gap: 0.8rem;
