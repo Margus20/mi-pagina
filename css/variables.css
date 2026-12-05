@@ -29,6 +29,14 @@
     --hero-glow: rgba(0, 74, 173, 0.08);
     --cta-glow: rgba(0, 74, 173, 0.10);
 
+    /* Colores y sombras adicionales (extraídos de buttons.css) */
+    --negro: #000000;
+    --amarillo-oscuro: #d9b504;
+    --sombra-azul: rgba(12, 183, 242, 0.45);
+    --sombra-amarilla: rgba(242, 203, 5, 0.5);
+    --sombra-verde: rgba(0, 255, 65, 0.5);
+    --sombra-verde-fuerte: rgba(0, 255, 65, 0.7);
+
     /* Tipografías centralizadas */
     --fuente-cuerpo: 'Nunito', 'Segoe UI', system-ui, sans-serif;
     --fuente-titulo: 'Russo One', sans-serif;
