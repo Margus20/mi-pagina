@@ -28,6 +28,10 @@
     --stat-color: #004AAD;
     --hero-glow: rgba(0, 74, 173, 0.08);
     --cta-glow: rgba(0, 74, 173, 0.10);
+
+    /* Tipografías centralizadas */
+    --fuente-cuerpo: 'Nunito', 'Segoe UI', system-ui, sans-serif;
+    --fuente-titulo: 'Russo One', sans-serif;
 }
 
 /* ===== TEMA OSCURO: estilo Matrix ===== */
