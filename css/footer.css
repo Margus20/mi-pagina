@@ -1,0 +1,43 @@
+/* ===== Footer (Mobile First) ===== */
+footer {
+    background: var(--footer-bg);
+    color: var(--footer-texto);
+    padding: 2rem 1rem;
+    text-align: center;
+    margin-top: 2rem;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+footer p { font-size: 1rem; }
+html.dark footer p { text-shadow: 0 0 10px rgba(0, 255, 65, 0.5); }
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+}
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #FFFFFF;
+    border: 2px solid #d9e0e8;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s, color 0.2s, border-color 0.2s;
+}
+.social-icon:hover { transform: translateY(-3px); }
+.social-instagram { color: var(--instagram); }
+.social-tiktok { color: var(--tiktok); }
+.social-telegram { color: var(--telegram); }
+html.dark .social-icon {
+    background: var(--matrix-green);
+    color: #000000;
+    border-color: var(--matrix-green);
+    box-shadow: 0 0 12px rgba(0, 255, 65, 0.5);
+}
+html.dark .social-icon:hover {
+    box-shadow: 0 0 22px rgba(0, 255, 65, 0.9);
+    transform: translateY(-3px);
+}
