@@ -29,7 +29,7 @@
     --hero-glow: rgba(0, 74, 173, 0.08);
     --cta-glow: rgba(0, 74, 173, 0.10);
 
-    /* Colores y sombras adicionales (extraídos de buttons.css, footer.css y header.css) */
+    /* Colores y sombras adicionales (extraídos de buttons.css, footer.css, header.css y hero.css) */
     --negro: #000000;
     --amarillo-oscuro: #d9b504;
     --verde-claro: #66ff88;
@@ -38,6 +38,7 @@
     --sombra-amarilla: rgba(242, 203, 5, 0.5);
     --sombra-naranja: rgba(217, 63, 7, 0.5);
     --sombra-verde: rgba(0, 255, 65, 0.5);
+    --sombra-verde-media: rgba(0, 255, 65, 0.6);
     --sombra-verde-suave: rgba(0, 255, 65, 0.3);
     --sombra-verde-fuerte: rgba(0, 255, 65, 0.7);
     --sombra-verde-maxima: rgba(0, 255, 65, 0.9);
