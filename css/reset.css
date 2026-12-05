@@ -3,7 +3,7 @@
 html { scroll-behavior: smooth; overflow-x: hidden; }
 body {
     overflow-x: hidden;
-    font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif;
+    font-family: var(--fuente-cuerpo);
     font-size: 1rem;
     font-weight: 600;
     background: var(--fondo);
@@ -17,7 +17,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ===== Tipografía base ===== */
 h1, h2, h3, .stat-number, .logo-text {
-    font-family: 'Russo One', sans-serif;
+    font-family: var(--fuente-titulo);
     letter-spacing: 0.5px;
 }
 
