@@ -1,0 +1,36 @@
+/* ===== Reset global y reglas de seguridad Mobile First ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
+body {
+    overflow-x: hidden;
+    font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.7;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Las imágenes nunca se salen de la pantalla */
+img { max-width: 100%; height: auto; display: block; }
+
+/* ===== Tipografía base ===== */
+h1, h2, h3, .stat-number, .logo-text {
+    font-family: 'Russo One', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+/* ===== Secciones (tamaños base para móvil) ===== */
+section {
+    padding: 2.5rem 1rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.section-title {
+    text-align: center;
+    font-size: clamp(1.5rem, 6vw, 2.4rem);
+    margin-bottom: 2rem;
+    color: var(--texto);
+}
+html.dark .section-title { text-shadow: 0 0 15px rgba(0, 255, 65, 0.5); }
