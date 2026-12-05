@@ -12,14 +12,9 @@
     z-index: 1000;
     transition: background 0.3s ease, box-shadow 0.3s ease;
 }
-#navbar.scrolled {
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
-}
-html.dark #navbar.scrolled {
-    box-shadow: 0 2px 12px rgba(0, 255, 65, 0.3);
-}
+#navbar.scrolled { box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25); }
+html.dark #navbar.scrolled { box-shadow: 0 2px 12px rgba(0, 255, 65, 0.3); }
 
-/* Logo más pequeño en móvil */
 .logo img {
     height: 40px;
     width: auto;
@@ -27,7 +22,7 @@ html.dark #navbar.scrolled {
     display: block;
 }
 
-/* En móvil: el menú está oculto por defecto */
+/* Menú oculto por defecto en móvil */
 .nav-links {
     position: fixed;
     top: 52px;
@@ -56,7 +51,7 @@ html.dark #navbar.scrolled {
 html.dark .nav-links a { text-shadow: 0 0 5px rgba(0, 255, 65, 0.3); }
 html.dark .nav-links a:hover { color: #66ff88; }
 
-/* Botón hamburguesa visible en móvil */
+/* Hamburguesa visible en móvil */
 .menu-toggle {
     display: flex;
     flex-direction: column;
@@ -69,10 +64,8 @@ html.dark .nav-links a:hover { color: #66ff88; }
     height: 3px;
     background: var(--header-texto);
     border-radius: 2px;
-    transition: transform 0.3s ease;
 }
 
-/* Botón de cambio de tema */
 .nav-right { display: flex; align-items: center; gap: 0.8rem; }
 .theme-toggle {
     background: var(--naranja);
