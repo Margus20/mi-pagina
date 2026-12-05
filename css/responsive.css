@@ -1,0 +1,36 @@
+/* ===== Responsive Mobile First ===== */
+
+/* Tablet y pantallas medianas (desde 768px) */
+@media (min-width: 768px) {
+    /* Header: logo más grande, menú en fila, hamburguesa oculta */
+    #navbar { padding: 0.6rem 1.5rem; }
+    .logo img { height: 52px; }
+    .nav-links {
+        position: static;
+        flex-direction: row;
+        background: transparent;
+        width: auto;
+        padding: 0;
+        transform: none;
+        border-bottom: none;
+    }
+    .nav-links a {
+        font-size: 1.05rem;
+        padding: 0;
+    }
+    .menu-toggle { display: none; }
+
+    /* Tipografía y secciones más grandes */
+    body { font-size: 1.15rem; }
+    section { padding: 4rem 1.5rem; }
+    .section-title {
+        font-size: clamp(1.8rem, 4.5vw, 2.4rem);
+        margin-bottom: 2.5rem;
+    }
+}
+
+/* Escritorio (desde 1024px) */
+@media (min-width: 1024px) {
+    .hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+    .typing-text { font-size: clamp(1.2rem, 3vw, 1.5rem); }
+}
