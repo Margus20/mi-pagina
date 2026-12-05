@@ -1,0 +1,31 @@
+/* ===== Hero (Mobile First: base para móvil) ===== */
+.hero {
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5rem 1rem 2rem;
+    background: radial-gradient(circle at 50% 30%, var(--hero-glow), transparent 60%);
+}
+.hero h1 {
+    font-size: clamp(1.8rem, 7vw, 3.4rem);
+    margin-bottom: 1rem;
+    color: var(--texto);
+}
+html.dark .hero h1 { text-shadow: 0 0 20px rgba(0, 255, 65, 0.6); }
+.typing-text {
+    font-family: 'Nunito', sans-serif;
+    font-size: clamp(1rem, 4vw, 1.5rem);
+    color: var(--typing-color);
+    min-height: 1.8em;
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+html.dark .typing-text { text-shadow: 0 0 15px rgba(0, 255, 65, 0.5); }
+.hero-buttons {
+    display: flex;
+    gap: 0.8rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
