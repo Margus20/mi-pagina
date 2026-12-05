@@ -9,7 +9,7 @@ body {
     background: var(--fondo);
     color: var(--texto);
     line-height: 1.7;
-    transition: background 0.3s ease, color 0.3s ease;
+    transition: background var(--transicion-base), color var(--transicion-base);
 }
 
 /* Las imágenes nunca se salen de la pantalla */
@@ -33,4 +33,4 @@ section {
     margin-bottom: 2rem;
     color: var(--texto);
 }
-html.dark .section-title { text-shadow: 0 0 15px rgba(0, 255, 65, 0.5); }
+html.dark .section-title { text-shadow: 0 0 15px var(--sombra-verde); }
