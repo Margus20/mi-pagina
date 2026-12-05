@@ -8,7 +8,7 @@ footer {
     transition: background 0.3s ease, color 0.3s ease;
 }
 footer p { font-size: 1rem; }
-html.dark footer p { text-shadow: 0 0 10px rgba(0, 255, 65, 0.5); }
+html.dark footer p { text-shadow: 0 0 10px var(--sombra-verde); }
 
 .social-icons {
     display: flex;
@@ -23,8 +23,8 @@ html.dark footer p { text-shadow: 0 0 10px rgba(0, 255, 65, 0.5); }
     width: 48px;
     height: 48px;
     border-radius: 12px;
-    background: #FFFFFF;
-    border: 2px solid #d9e0e8;
+    background: var(--fondo);
+    border: 2px solid var(--borde);
     transition: transform 0.2s, box-shadow 0.2s, background 0.2s, color 0.2s, border-color 0.2s;
 }
 .social-icon:hover { transform: translateY(-3px); }
@@ -33,11 +33,11 @@ html.dark footer p { text-shadow: 0 0 10px rgba(0, 255, 65, 0.5); }
 .social-telegram { color: var(--telegram); }
 html.dark .social-icon {
     background: var(--matrix-green);
-    color: #000000;
+    color: var(--negro);
     border-color: var(--matrix-green);
-    box-shadow: 0 0 12px rgba(0, 255, 65, 0.5);
+    box-shadow: 0 0 12px var(--sombra-verde);
 }
 html.dark .social-icon:hover {
-    box-shadow: 0 0 22px rgba(0, 255, 65, 0.9);
+    box-shadow: 0 0 22px var(--sombra-verde-maxima);
     transform: translateY(-3px);
 }
