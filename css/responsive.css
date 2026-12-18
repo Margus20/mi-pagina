@@ -64,6 +64,14 @@
     /* Footer más espacioso */
     footer { padding: 2rem 1.5rem; }
     footer p { font-size: 1.05rem; }
+
+    /* Páginas internas y tarjetas de acceso */
+    .page-header { padding-top: 7rem; }
+    .page-header .page-subtitle { font-size: 1.1rem; }
+    .explore-grid { gap: 1.5rem; }
+    .explore-card { padding: 1.8rem; }
+    .explore-card h3 { font-size: 1.25rem; }
+    .explore-card p { font-size: 1.1rem; }
 }
 
 /* Escritorio (desde 1024px) */
