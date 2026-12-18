@@ -1,0 +1,52 @@
+/* ===== pages.css: estructura de páginas internas y tarjetas de acceso ===== */
+
+/* Encabezado de páginas internas (Mobile First) */
+.page-header {
+    padding-top: 6rem;
+    padding-bottom: 1rem;
+}
+.page-header .section-title {
+    margin-bottom: 0.5rem;
+}
+.page-header .page-subtitle {
+    text-align: center;
+    color: var(--texto-suave);
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
+
+/* Tarjetas de acceso rápido del inicio (Mobile First) */
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.2rem;
+}
+.explore-card {
+    display: block;
+    background: var(--fondo-suave);
+    border: 1px solid var(--borde);
+    border-left: 4px solid var(--celeste);
+    border-radius: 14px;
+    padding: 1.5rem;
+    text-decoration: none;
+    color: var(--texto);
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+.explore-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px var(--sombra-negra-suave);
+    border-left-color: var(--naranja);
+}
+html.dark .explore-card { border-left-color: var(--matrix-green); }
+html.dark .explore-card:hover {
+    border-left-color: var(--verde-claro);
+    box-shadow: 0 0 20px var(--sombra-verde-suave);
+}
+.explore-icon { font-size: 2.4rem; margin-bottom: 0.6rem; }
+.explore-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+    color: var(--texto);
+}
+html.dark .explore-card h3 { text-shadow: 0 0 8px var(--sombra-verde-baja); }
+.explore-card p { color: var(--texto-suave); font-size: 1rem; }
