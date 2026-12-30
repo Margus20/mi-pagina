@@ -109,3 +109,9 @@ html.dark .project-tile:hover {
     overflow: hidden;
     text-overflow: ellipsis;
 }
+
+/* En modo Matrix el título se pinta de verde con brillo, como el resto del sitio */
+html.dark .project-tile-title {
+    color: var(--matrix-green);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8), 0 0 10px var(--sombra-verde);
+}
