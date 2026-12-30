@@ -45,36 +45,50 @@
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/pages.css">
-    <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
     <div id="header-placeholder"></div>
 
     <section class="page-header" id="proyectos">
-        <h2 class="section-title reveal">🚀 Lo que hago</h2>
+        <h2 class="section-title reveal">Proyectos</h2>
         <p class="page-subtitle reveal">Automatización, bots y diseño digital hecho desde Venezuela.</p>
-        <div class="projects-grid">
-            <div class="project-card reveal">
-                <div class="project-icon">⚾</div>
-                <h3>Bot de Noticias LVBP</h3>
-                <p>Sistema automatizado que publica noticias de béisbol venezolano 4 veces al día en mi canal de Telegram, sin intervención manual.</p>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-icon">🎵</div>
-                <h3>Bot Descargador YouTube</h3>
-                <p>Bot de Telegram que permite descargar videos y música de YouTube de forma sencilla, funcionando 24/7 en mi tableta.</p>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-icon">🎂</div>
-                <h3>Videos de Invitación</h3>
-                <p>Diseño invitaciones digitales personalizadas para cumpleaños con animaciones, música y efectos profesionales.</p>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-icon">⚙️</div>
-                <h3>Automatización GitHub</h3>
-                <p>Configuro sistemas que trabajan en la nube las 24 horas, con memoria inteligente y cero costos de mantenimiento.</p>
-            </div>
+
+        <!--
+          Cada bloque .project-tile es una imagen clicable de ancho completo.
+          - Cambia el href="#" por la URL real de tu app o página.
+          - Cambia el src por la ruta de tu imagen dentro de img/proyectos/.
+          - El alt describe la imagen para accesibilidad y buscadores.
+        -->
+        <div class="projects-feed">
+            <a href="#" class="project-tile reveal" aria-label="Abrir Bot de Noticias LVBP">
+                <img src="img/proyectos/bot-lvbp.jpg" alt="Bot de Noticias LVBP" class="project-tile-img">
+                <div class="project-tile-overlay">
+                    <h3 class="project-tile-title">Bot de Noticias LVBP</h3>
+                    <p class="project-tile-desc">Noticias de béisbol venezolano, 4 veces al día en Telegram.</p>
+                </div>
+            </a>
+            <a href="#" class="project-tile reveal" aria-label="Abrir Bot Descargador YouTube">
+                <img src="img/proyectos/bot-youtube.jpg" alt="Bot Descargador YouTube" class="project-tile-img">
+                <div class="project-tile-overlay">
+                    <h3 class="project-tile-title">Bot Descargador YouTube</h3>
+                    <p class="project-tile-desc">Descarga videos y música de YouTube, funcionando 24/7.</p>
+                </div>
+            </a>
+            <a href="#" class="project-tile reveal" aria-label="Abrir Videos de Invitación">
+                <img src="img/proyectos/videos-invitacion.jpg" alt="Videos de Invitación" class="project-tile-img">
+                <div class="project-tile-overlay">
+                    <h3 class="project-tile-title">Videos de Invitación</h3>
+                    <p class="project-tile-desc">Invitaciones digitales para cumpleaños con animación y música.</p>
+                </div>
+            </a>
+            <a href="#" class="project-tile reveal" aria-label="Abrir Automatización GitHub">
+                <img src="img/proyectos/automatizacion.jpg" alt="Automatización GitHub" class="project-tile-img">
+                <div class="project-tile-overlay">
+                    <h3 class="project-tile-title">Automatización GitHub</h3>
+                    <p class="project-tile-desc">Sistemas en la nube las 24 horas, sin costos de mantenimiento.</p>
+                </div>
+            </a>
         </div>
     </section>
 
