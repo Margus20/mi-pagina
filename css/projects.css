@@ -38,7 +38,7 @@ html.dark .project-card h3 { text-shadow: 0 0 8px var(--sombra-verde-baja); }
 
 /* ===== Feed de imágenes de ancho completo (Mobile First) ===== */
 
-/* Contenedor vertical: una imagen debajo de otra */
+/* Contenedor vertical: una imagen debajo de otra, sin límite de cantidad */
 .projects-feed {
     display: flex;
     flex-direction: column;
@@ -56,6 +56,7 @@ html.dark .project-card h3 { text-shadow: 0 0 8px var(--sombra-verde-baja); }
     border-radius: 14px;
     text-decoration: none;
     background: var(--fondo-suave);
+    cursor: pointer;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 .project-tile:hover {
@@ -79,7 +80,9 @@ html.dark .project-tile:hover {
     transform: scale(1.05);
 }
 
-/* Degradado oscuro encima de la imagen para que el texto se lea */
+/* Degradado oscuro encima de la imagen para que el texto se lea.
+   pointer-events: none hace que el toque pase al enlace padre,
+   así la tarjeta entera (imagen + degradado + texto) es clicable. */
 .project-tile-overlay {
     position: absolute;
     bottom: 0;
@@ -91,16 +94,20 @@ html.dark .project-tile:hover {
     flex-direction: column;
     justify-content: flex-end;
     gap: 0.3rem;
+    pointer-events: none;
 }
 
-/* Título sobre la imagen */
+/* Título sobre la imagen: siempre en una sola línea, adaptado al ancho del teléfono */
 .project-tile-title {
     font-family: var(--fuente-titulo);
-    font-size: 1.3rem;
+    font-size: clamp(1rem, 4.5vw, 1.3rem);
     color: #FFFFFF;
     margin: 0;
     letter-spacing: 0.5px;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 /* Descripción sobre la imagen */
