@@ -1,4 +1,6 @@
 /* ===== Proyectos (Mobile First) ===== */
+
+/* ===== Tarjetas de texto (usadas en el blog) ===== */
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -32,4 +34,80 @@ html.dark .project-card h3 { text-shadow: 0 0 8px var(--sombra-verde-baja); }
 .project-card p {
     color: var(--texto-suave);
     font-size: 1.1rem;
+}
+
+/* ===== Feed de imágenes de ancho completo (Mobile First) ===== */
+
+/* Contenedor vertical: una imagen debajo de otra */
+.projects-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+}
+
+/* Cada tarjeta imagen: bloque clicable de ancho completo */
+.project-tile {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 14px;
+    text-decoration: none;
+    background: var(--fondo-suave);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-tile:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px var(--sombra-negra-suave);
+}
+html.dark .project-tile:hover {
+    box-shadow: 0 0 24px var(--sombra-verde-suave);
+}
+
+/* La imagen: ocupa todo el ancho, rellena el alto, recorta bordes */
+.project-tile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.4s ease;
+}
+.project-tile:hover .project-tile-img {
+    transform: scale(1.05);
+}
+
+/* Degradado oscuro encima de la imagen para que el texto se lea */
+.project-tile-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1.5rem 1rem 1rem;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.4) 60%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 0.3rem;
+}
+
+/* Título sobre la imagen */
+.project-tile-title {
+    font-family: var(--fuente-titulo);
+    font-size: 1.3rem;
+    color: #FFFFFF;
+    margin: 0;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+/* Descripción sobre la imagen */
+.project-tile-desc {
+    font-family: var(--fuente-cuerpo);
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
 }
