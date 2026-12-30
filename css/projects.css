@@ -109,12 +109,3 @@ html.dark .project-tile:hover {
     overflow: hidden;
     text-overflow: ellipsis;
 }
-
-/* Descripción sobre la imagen */
-.project-tile-desc {
-    font-family: var(--fuente-cuerpo);
-    font-size: 0.95rem;
-    color: rgba(255, 255, 255, 0.9);
-    margin: 0;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
-}
