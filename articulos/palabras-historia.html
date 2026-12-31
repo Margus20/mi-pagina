@@ -81,24 +81,36 @@
         <!-- Sección de comentarios -->
         <section class="article-comments" id="comentarios">
             <h3>Comentarios</h3>
-            <p style="color: var(--texto-suave); font-size: 0.95rem;">
-                Los comentarios se habilitarán en breve. Mientras tanto, puedes escribirme directamente por
-                <a href="https://t.me/MarcosVargasr" target="_blank" rel="noopener">Telegram</a>.
-            </p>
-            <!--
-              AQUÍ SE INTEGRARÁ EL SISTEMA DE COMENTARIOS CON SUPABASE.
-              El contenedor quedará listo para recibir el formulario de comentar
-              (nombre + mensaje + botón enviar) y la lista de comentarios.
-              La integración se hará por fases; no pegar código hasta tener la
-              cuenta, el proyecto y la tabla creados en Supabase.
-            -->
+            <p class="comments-count" id="commentsCount">Cargando...</p>
+
+            <form class="comments-form" id="commentForm">
+                <label for="commentName">Tu nombre</label>
+                <input type="text" id="commentName" name="nombre" placeholder="Escribe tu nombre" maxlength="60" autocomplete="name">
+
+                <label for="commentMsg">Tu comentario</label>
+                <textarea id="commentMsg" name="mensaje" rows="4" placeholder="Comparte tu opinión o esa palabra que te sorprendió..." maxlength="1000"></textarea>
+
+                <button type="submit" class="btn btn-primary">Enviar comentario</button>
+                <p class="comments-status" id="commentsStatus" aria-live="polite"></p>
+            </form>
+
+            <div class="comments-list" id="commentsList"></div>
         </section>
     </article>
 
     <div id="footer-placeholder"></div>
 
-    <!-- Define desde qué carpeta se cargan header y footer (subcarpeta = '../') -->
+    <!-- Configuración de Supabase para ESTE artículo -->
     <script>window.RUTA_BASE = '../';</script>
+    <script>window.SUPABASE_URL = 'https://gzqnfxjhieluuoitrreb.supabase.co';</script>
+    <script>window.SUPABASE_ANON_KEY = 'sb_publishable_08TEkH4hTZlAnErn6mTB1w_KtjGKbTA';</script>
+    <script>window.ARTICULO_SLUG = 'palabras-historia';</script>
+
+    <!-- SDK de Supabase desde CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Scripts del sitio -->
     <script src="../js/script.js"></script>
+    <script src="../js/comentarios.js"></script>
 </body>
 </html>
