@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | El Cuarto de Gustavo</title>
+    <meta name="description" content="Servicios digitales de Marcos Vargas: videos de invitación, bots de Telegram, automatización GitHub y asesoría. Pagos en bolívares vía Pago Móvil.">
+    <meta name="author" content="Marcos Vargas">
+
+    <link rel="icon" type="image/jpeg" href="img/favicon.jpg">
+    <link rel="apple-touch-icon" href="img/favicon.jpg">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="El Cuarto de Gustavo">
+    <meta property="og:title" content="Tienda | El Cuarto de Gustavo">
+    <meta property="og:description" content="Servicios digitales de Marcos Vargas: videos de invitación, bots de Telegram, automatización GitHub y asesoría. Pagos en bolívares vía Pago Móvil.">
+    <meta property="og:image" content="https://margus20.github.io/mi-pagina/img/compartir.jpg">
+    <meta property="og:url" content="https://margus20.github.io/mi-pagina/tienda.html">
+    <meta property="og:locale" content="es_VE">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tienda | El Cuarto de Gustavo">
+    <meta name="twitter:description" content="Servicios digitales de Marcos Vargas: videos de invitación, bots de Telegram, automatización GitHub y asesoría. Pagos en bolívares vía Pago Móvil.">
+    <meta name="twitter:image" content="https://margus20.github.io/mi-pagina/img/compartir.jpg">
+
+    <script>
+        if (localStorage.getItem('tema') === 'oscuro') {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Russo+One&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/stats.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link rel="stylesheet" href="css/story.css">
+    <link rel="stylesheet" href="css/support.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <section class="page-header" id="tienda">
+        <h2 class="section-title reveal">Tienda</h2>
+        <p class="page-subtitle reveal">Servicios digitales hechos desde Venezuela. Pagos en bolívares vía Pago Móvil.</p>
+
+        <!--
+          RECETA PARA AÑADIR MÁS PRODUCTOS (no hay límite, añade los que quieras):
+          Copia el bloque <div class="shop-card"> ... </div> y pégalo dentro del
+          .shop-grid. En cada copia cambia:
+          - el src por la ruta de tu imagen dentro de img/tienda/,
+          - el alt por una descripción de la imagen,
+          - el título, la descripción y el precio,
+          - el texto del mensaje de Telegram en el href del botón.
+        -->
+        <div class="shop-grid">
+            <div class="shop-card reveal">
+                <img src="img/tienda/video-invitacion.jpg" alt="Invitación de cumpleaños digital con animaciones y música" class="shop-card-img">
+                <div class="shop-card-body">
+                    <h3 class="shop-card-title">Video de invitación</h3>
+                    <p class="shop-card-desc">Invitación digital personalizada para cumpleaños, con animaciones, música y efectos profesionales. Se entrega lista para compartir por WhatsApp.</p>
+                    <div class="shop-card-price">Consultar</div>
+                    <a href="https://t.me/MarcosVargasr?text=Hola%20Marcos,%20me%20interesa%20el%20servicio%20de%20video%20de%20invitaci%C3%B3n" class="btn btn-primary" target="_blank" rel="noopener">Cotizar</a>
+                </div>
+            </div>
+            <div class="shop-card reveal">
+                <img src="img/tienda/bot-telegram.jpg" alt="Bot de Telegram personalizado" class="shop-card-img">
+                <div class="shop-card-body">
+                    <h3 class="shop-card-title">Bot de Telegram</h3>
+                    <p class="shop-card-desc">Bot a medida para tu grupo o canal, con las funciones que necesites: bienvenida, respuestas automáticas, moderación, descarga de contenido y más.</p>
+                    <div class="shop-card-price">Consultar</div>
+                    <a href="https://t.me/MarcosVargasr?text=Hola%20Marcos,%20me%20interesa%20un%20bot%20de%20Telegram%20personalizado" class="btn btn-primary" target="_blank" rel="noopener">Cotizar</a>
+                </div>
+            </div>
+            <div class="shop-card reveal">
+                <img src="img/tienda/automatizacion.jpg" alt="Sistema de automatización en la nube" class="shop-card-img">
+                <div class="shop-card-body">
+                    <h3 class="shop-card-title">Automatización GitHub</h3>
+                    <p class="shop-card-desc">Sistema que trabaja 24/7 en la nube, con memoria inteligente y cero costos de mantenimiento. Ideal para publicaciones automáticas, respaldos y tareas repetitivas.</p>
+                    <div class="shop-card-price">Consultar</div>
+                    <a href="https://t.me/MarcosVargasr?text=Hola%20Marcos,%20me%20interesa%20un%20servicio%20de%20automatizaci%C3%B3n%20con%20GitHub" class="btn btn-primary" target="_blank" rel="noopener">Cotizar</a>
+                </div>
+            </div>
+            <div class="shop-card reveal">
+                <img src="img/tienda/asesoria.jpg" alt="Asesoría en automatización digital" class="shop-card-img">
+                <div class="shop-card-body">
+                    <h3 class="shop-card-title">Asesoría en automatización</h3>
+                    <p class="shop-card-desc">Te guío paso a paso para montar tu propio sistema automatizado. Ideal si quieres aprender a hacerlo tú mismo y no depender de nadie.</p>
+                    <div class="shop-card-price">Consultar</div>
+                    <a href="https://t.me/MarcosVargasr?text=Hola%20Marcos,%20me%20interesa%20una%20asesor%C3%ADa%20en%20automatizaci%C3%B3n" class="btn btn-primary" target="_blank" rel="noopener">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
