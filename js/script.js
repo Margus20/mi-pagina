@@ -3,12 +3,11 @@ async function loadComponents() {
     // Ruta base: vacía para páginas en la raíz, '../' para páginas en subcarpeta (ej: articulos/)
     const base = (typeof window.RUTA_BASE === 'string') ? window.RUTA_BASE : '';
 
-    // Reescribe rutas relativas locales (src e href) prefijándolas con la base,
-    // sin tocar enlaces absolutos (http/https), anclas (#), ni rutas que ya empiezan con /
-    function reescribirRutas(html) {
-        return html
-            .replace(/src="(?!https?:|data:|\/)([^"]+)"/g, 'src="' + base + '$1"')
-            .replace(/href="(?!https?:|#|\/|mailto:|tel:)([^"]+)"/g, 'href="' + base + '$1"');
+    // Reemplaza el marcador {{BASE}} por la ruta base correspondiente.
+    // En la raíz queda vacío y las rutas funcionan igual que siempre.
+    // En subcarpeta queda '../' y las rutas apuntan correctamente.
+    function aplicarBase(html) {
+        return html.replace(/\{\{BASE\}\}/g, base);
     }
 
     try {
@@ -16,8 +15,8 @@ async function loadComponents() {
             fetch(base + 'components/header.html'),
             fetch(base + 'components/footer.html')
         ]);
-        const headerHtml = reescribirRutas(await headerRes.text());
-        const footerHtml = reescribirRutas(await footerRes.text());
+        const headerHtml = aplicarBase(await headerRes.text());
+        const footerHtml = aplicarBase(await footerRes.text());
         document.getElementById('header-placeholder').innerHTML = headerHtml;
         document.getElementById('footer-placeholder').innerHTML = footerHtml;
     } catch (err) {
