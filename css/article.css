@@ -1,0 +1,83 @@
+/* ===== Article (Mobile First) ===== */
+
+/* Contenedor del artículo: ancho cómodo para lectura */
+.article-container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 1rem 3rem;
+}
+
+/* Imagen hero del artículo: ancho completo arriba */
+.article-hero {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    display: block;
+}
+
+/* Título del artículo */
+.article-title {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(1.6rem, 6vw, 2.2rem);
+    color: var(--texto);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.5px;
+}
+html.dark .article-title { text-shadow: 0 0 15px var(--sombra-verde); }
+
+/* Metadatos (fecha, autor) */
+.article-meta {
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--borde);
+}
+
+/* Cuerpo del artículo */
+.article-body {
+    font-family: var(--fuente-cuerpo);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--texto);
+}
+.article-body p {
+    margin-bottom: 1.2rem;
+}
+.article-body h2 {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(1.2rem, 4vw, 1.5rem);
+    color: var(--texto);
+    margin-top: 2rem;
+    margin-bottom: 0.8rem;
+}
+html.dark .article-body h2 { text-shadow: 0 0 10px var(--sombra-verde-baja); }
+.article-body strong {
+    color: var(--naranja);
+}
+html.dark .article-body strong {
+    color: var(--matrix-green);
+}
+
+/* Sección de comentarios */
+.article-comments {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--borde);
+}
+.article-comments h3 {
+    font-family: var(--fuente-titulo);
+    font-size: 1.3rem;
+    color: var(--texto);
+    margin-bottom: 1rem;
+}
+html.dark .article-comments h3 { text-shadow: 0 0 10px var(--sombra-verde-baja); }
+
+/* Ajustes responsive para tablet y escritorio */
+@media (min-width: 768px) {
+    .article-container { padding: 3rem 1.5rem 4rem; }
+    .article-body { font-size: 1.1rem; }
+}
