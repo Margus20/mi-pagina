@@ -115,3 +115,101 @@ html.dark .project-tile-title {
     color: var(--matrix-green);
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8), 0 0 10px var(--sombra-verde);
 }
+
+/* ===== Tienda (Mobile First) ===== */
+
+/* Grid de productos: 1 columna en móvil, 2 en tablet, 3 en escritorio */
+.shop-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+@media (min-width: 768px) {
+    .shop-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+    .shop-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Tarjeta de producto */
+.shop-card {
+    background: var(--fondo-suave);
+    border: 1px solid var(--borde);
+    border-left: 4px solid var(--azul-fuerte);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+.shop-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px var(--sombra-negra-suave);
+    border-left-color: var(--celeste);
+}
+html.dark .shop-card { border-left-color: var(--matrix-green); }
+html.dark .shop-card:hover {
+    border-left-color: var(--verde-claro);
+    box-shadow: 0 0 20px var(--sombra-verde-suave);
+}
+
+/* Imagen del producto */
+.shop-card-img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Cuerpo de la tarjeta */
+.shop-card-body {
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    flex: 1;
+}
+
+/* Título del producto */
+.shop-card-title {
+    font-family: var(--fuente-titulo);
+    font-size: 1.15rem;
+    color: var(--texto);
+    margin: 0;
+}
+html.dark .shop-card-title { text-shadow: 0 0 8px var(--sombra-verde-baja); }
+
+/* Descripción del producto */
+.shop-card-desc {
+    color: var(--texto-suave);
+    font-size: 0.95rem;
+    margin: 0;
+    flex: 1;
+}
+
+/* Precio en bolívares */
+.shop-card-price {
+    font-family: var(--fuente-titulo);
+    font-size: 1.3rem;
+    color: var(--naranja);
+    margin: 0.3rem 0;
+}
+html.dark .shop-card-price {
+    color: var(--matrix-green);
+    text-shadow: 0 0 10px var(--sombra-verde);
+}
+
+/* Botón de cotizar alineado a la izquierda */
+.shop-card .btn {
+    align-self: flex-start;
+    margin-top: 0.3rem;
+}
+
+/* Ajuste responsive para tablet: títulos un poco más grandes */
+@media (min-width: 768px) {
+    .shop-card-body { padding: 1.5rem; }
+    .shop-card-title { font-size: 1.25rem; }
+    .shop-card-desc { font-size: 1rem; }
+    .shop-card-price { font-size: 1.4rem; }
+}
