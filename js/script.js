@@ -1,9 +1,11 @@
 // ===== Carga del header y footer desde la carpeta components =====
 async function loadComponents() {
+    // Ruta base: vacía para páginas en la raíz, '../' para páginas en subcarpeta (ej: articulos/)
+    const base = (typeof window.RUTA_BASE === 'string') ? window.RUTA_BASE : '';
     try {
         const [headerRes, footerRes] = await Promise.all([
-            fetch('components/header.html'),
-            fetch('components/footer.html')
+            fetch(base + 'components/header.html'),
+            fetch(base + 'components/footer.html')
         ]);
         document.getElementById('header-placeholder').innerHTML = await headerRes.text();
         document.getElementById('footer-placeholder').innerHTML = await footerRes.text();
