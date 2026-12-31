@@ -2,13 +2,24 @@
 async function loadComponents() {
     // Ruta base: vacía para páginas en la raíz, '../' para páginas en subcarpeta (ej: articulos/)
     const base = (typeof window.RUTA_BASE === 'string') ? window.RUTA_BASE : '';
+
+    // Reescribe rutas relativas locales (src e href) prefijándolas con la base,
+    // sin tocar enlaces absolutos (http/https), anclas (#), ni rutas que ya empiezan con /
+    function reescribirRutas(html) {
+        return html
+            .replace(/src="(?!https?:|data:|\/)([^"]+)"/g, 'src="' + base + '$1"')
+            .replace(/href="(?!https?:|#|\/|mailto:|tel:)([^"]+)"/g, 'href="' + base + '$1"');
+    }
+
     try {
         const [headerRes, footerRes] = await Promise.all([
             fetch(base + 'components/header.html'),
             fetch(base + 'components/footer.html')
         ]);
-        document.getElementById('header-placeholder').innerHTML = await headerRes.text();
-        document.getElementById('footer-placeholder').innerHTML = await footerRes.text();
+        const headerHtml = reescribirRutas(await headerRes.text());
+        const footerHtml = reescribirRutas(await footerRes.text());
+        document.getElementById('header-placeholder').innerHTML = headerHtml;
+        document.getElementById('footer-placeholder').innerHTML = footerHtml;
     } catch (err) {
         console.error('Error al cargar componentes:', err);
     }
