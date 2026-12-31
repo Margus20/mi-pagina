@@ -53,22 +53,27 @@
     <section class="page-header" id="blog">
         <h2 class="section-title reveal">Blog</h2>
         <p class="page-subtitle reveal">Tecnología, anécdotas e historias personales desde Venezuela.</p>
-        <div class="projects-grid">
-            <div class="project-card reveal">
-                <div class="project-icon">🤖</div>
-                <h3>Cómo creé un bot de Telegram desde mi tableta</h3>
-                <p>Próximamente. El paso a paso para montar un bot sin computadora.</p>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-icon">☁️</div>
-                <h3>Automatización gratis con GitHub Actions</h3>
-                <p>Próximamente. Cómo hacer que tus sistemas trabajen 24/7 sin costo.</p>
-            </div>
-            <div class="project-card reveal">
-                <div class="project-icon">💡</div>
-                <h3>Emprender con discapacidad desde casa</h3>
-                <p>Próximamente. Mi experiencia y consejos para otros emprendedores.</p>
-            </div>
+
+        <!--
+          RECETA PARA AÑADIR MÁS ARTÍCULOS (no hay límite, añade los que quieras):
+          1. Crea un archivo nuevo en la carpeta articulos/ (ej: articulos/mi-articulo.html)
+             copiando la estructura de articulos/palabras-historia.html.
+          2. Copia el bloque <a class="project-tile"> de abajo y pégalo aquí,
+             justo antes del </div> que cierra el feed (ponlo al inicio para que lo
+             más nuevo aparezca primero).
+          3. En la copia cambia solo tres cosas:
+             - el href por la ruta de tu artículo (ej: articulos/mi-articulo.html),
+             - el src por la ruta de tu imagen dentro de img/blog/,
+             - el alt y el título por los tuyos.
+          Mantén el título corto (una línea) para que se vea limpio en el teléfono.
+        -->
+        <div class="projects-feed">
+            <a href="articulos/palabras-historia.html" class="project-tile reveal" aria-label="Leer Palabras con historia">
+                <img src="img/blog/palabras-historia.jpg" alt="Libro abierto del que flotan íconos tecnológicos: Bluetooth, código, nube, timón de barco y mariposa" class="project-tile-img">
+                <div class="project-tile-overlay">
+                    <h3 class="project-tile-title">Palabras con historia</h3>
+                </div>
+            </a>
         </div>
     </section>
 
