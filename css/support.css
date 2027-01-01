@@ -1,4 +1,6 @@
 /* ===== Apoyo (Mobile First) ===== */
+
+/* ===== Bloques originales (conservados) ===== */
 .support-options {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -36,3 +38,138 @@ html.dark .support-card h3 { text-shadow: 0 0 8px var(--sombra-verde-baja); }
 }
 .cta-box p { color: var(--texto); font-size: 1.15rem; }
 html.dark .cta-box p { text-shadow: 0 0 10px var(--sombra-verde-baja); }
+
+/* ===== Tarjetas de contacto profesionales (nueva versión) ===== */
+
+/* Grid de tarjetas: 1 columna en móvil, 2 en tablet/escritorio */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 2rem auto 0;
+}
+@media (min-width: 768px) {
+    .contact-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* Tarjeta individual */
+.contact-card {
+    background: var(--fondo-suave);
+    border: 1px solid var(--borde);
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+.contact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px var(--sombra-negra-suave);
+}
+html.dark .contact-card:hover {
+    box-shadow: 0 0 24px var(--sombra-verde-suave);
+}
+
+/* Franja superior con degradado */
+.contact-card-top {
+    height: 90px;
+    background: linear-gradient(135deg, var(--naranja), var(--azul-fuerte));
+    position: relative;
+}
+.contact-card-top-support {
+    background: linear-gradient(135deg, var(--celeste), var(--naranja));
+}
+html.dark .contact-card-top {
+    background: linear-gradient(135deg, var(--matrix-green), #0a0a0a);
+}
+html.dark .contact-card-top-support {
+    background: linear-gradient(135deg, #0a0a0a, var(--matrix-green));
+}
+
+/* Logo circular superpuesto */
+.contact-card-logo {
+    position: absolute;
+    left: 1.5rem;
+    bottom: -28px;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--fondo);
+    border: 3px solid var(--fondo-suave);
+    object-fit: cover;
+    padding: 4px;
+}
+html.dark .contact-card-logo { border-color: var(--fondo-suave); }
+
+/* Cuerpo de la tarjeta */
+.contact-card-body {
+    padding: 2.2rem 1.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    flex: 1;
+}
+
+/* Nombre */
+.contact-card-name {
+    font-family: var(--fuente-titulo);
+    font-size: 1.4rem;
+    color: var(--texto);
+    margin: 0;
+}
+html.dark .contact-card-name { text-shadow: 0 0 10px var(--sombra-verde-baja); }
+
+/* Rol */
+.contact-card-role {
+    color: var(--texto-suave);
+    font-size: 0.95rem;
+    margin: 0 0 0.9rem;
+}
+
+/* Contenedor de botones píldora */
+.contact-card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: auto;
+}
+
+/* Botón píldora genérico */
+.contact-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.55rem 1rem;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #FFFFFF;
+    transition: transform 0.2s, filter 0.2s;
+}
+.contact-pill:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+.contact-pill svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+    flex-shrink: 0;
+}
+
+/* Colores de marca para cada botón */
+.contact-pill.whatsapp { background: #25D366; }
+.contact-pill.telegram { background: #229ED9; }
+.contact-pill.store { background: var(--naranja); }
+html.dark .contact-pill.store { background: var(--matrix-green); color: #000000; }
+.contact-pill.kofi { background: #FF5E5B; }
+.contact-pill.binance { background: #F0B90B; color: #000000; }
+
+/* ID de Binance Pay */
+.contact-card-id {
+    font-size: 0.8rem;
+    color: var(--texto-suave);
+    margin: 0.7rem 0 0;
+}
