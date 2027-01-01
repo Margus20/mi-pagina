@@ -1,4 +1,6 @@
 /* ===== Historia (Mobile First) ===== */
+
+/* ===== Tarjeta de historia (conservada, no se usa en la nueva versión pero no se borra) ===== */
 .story-card {
     background: var(--fondo-suave);
     border: 1px solid var(--borde);
@@ -12,3 +14,151 @@
 }
 html.dark .story-card { border-left-color: var(--matrix-green); }
 .story-card p { font-size: 1.1rem; }
+
+/* ===== Línea de tiempo (nueva estructura de capítulos) ===== */
+
+/* Contenedor de la línea de tiempo */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 2rem auto 0;
+    padding-left: 3rem;
+}
+
+/* Línea vertical que conecta los capítulos */
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 1.5rem;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--borde);
+    border-radius: 2px;
+}
+html.dark .timeline::before {
+    background: var(--matrix-green);
+    opacity: 0.3;
+}
+
+/* Cada capítulo */
+.timeline-item {
+    position: relative;
+    margin-bottom: 3rem;
+}
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+/* Número del capítulo (círculo naranja/verde) */
+.timeline-number {
+    position: absolute;
+    left: -3rem;
+    top: 0;
+    width: 3rem;
+    height: 3rem;
+    background: var(--naranja);
+    color: #FFFFFF;
+    font-family: var(--fuente-titulo);
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+html.dark .timeline-number {
+    background: var(--matrix-green);
+    color: #000000;
+    box-shadow: 0 0 15px var(--sombra-verde);
+}
+
+/* Contenido del capítulo (tarjeta con imagen y texto) */
+.timeline-content {
+    background: var(--fondo-suave);
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+    padding: 1.2rem;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+.timeline-content:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px var(--sombra-negra-suave);
+}
+html.dark .timeline-content:hover {
+    box-shadow: 0 0 20px var(--sombra-verde-suave);
+}
+
+/* Imagen del capítulo */
+.timeline-img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* Título del capítulo */
+.timeline-title {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(1.1rem, 4vw, 1.4rem);
+    color: var(--texto);
+    margin-bottom: 0.8rem;
+    letter-spacing: 0.5px;
+}
+html.dark .timeline-title {
+    text-shadow: 0 0 10px var(--sombra-verde-baja);
+}
+
+/* Texto del capítulo */
+.timeline-text {
+    color: var(--texto);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Ajustes responsive para tablet */
+@media (min-width: 768px) {
+    .timeline {
+        padding-left: 4rem;
+    }
+    .timeline::before {
+        left: 2rem;
+    }
+    .timeline-number {
+        left: -4rem;
+        width: 4rem;
+        height: 4rem;
+        font-size: 1.5rem;
+    }
+    .timeline-content {
+        padding: 1.5rem;
+    }
+    .timeline-text {
+        font-size: 1.05rem;
+    }
+}
+
+/* Ajustes responsive para escritorio: imagen al lado del texto */
+@media (min-width: 1024px) {
+    .timeline-item {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 2rem;
+        align-items: start;
+    }
+    .timeline-number {
+        left: -4rem;
+    }
+    .timeline-content {
+        grid-column: 2;
+    }
+    .timeline-img {
+        margin-bottom: 0;
+    }
+}
